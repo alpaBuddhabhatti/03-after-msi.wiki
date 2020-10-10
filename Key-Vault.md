@@ -7,6 +7,12 @@
 ### -	Remove Redis cache connection string from configuration 
 ### -	Add support to load the connection string from Azure Key Vault 
 
+### Following two packages need to installed 
+
+     Microsoft.IdentityModel.Clients.ActiveDirectory
+     Microsoft.Azure.KeyVault
+
+
 
 # ### Code change
 
