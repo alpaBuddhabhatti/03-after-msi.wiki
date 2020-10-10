@@ -1,11 +1,10 @@
-### 1.	Move the configuration to KV
-### 2.	Create a system identity for your App Service
-### 3.	Update the configuration values with the new syntax
-### 4.	Deploy your App Service/Azure function 
-### 5.	Give GET KV SECRETS access to the App identity
-### 6.	Test your application
+# Move the configuration to KV
 
-
+### 	Create a system identity for your App Service
+### 	Update the configuration values with the new syntax
+### 	Deploy your App Service/Azure function 
+###	Give GET KV SECRETS access to the App identity
+### 	Test your application
 
 1 Create Azure key vault service
 
