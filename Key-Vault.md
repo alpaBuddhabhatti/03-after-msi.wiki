@@ -2,7 +2,7 @@
 
 ### 1 Create a new Vault in Azure Key Vault 
 ### 2.	Move the Redis cache connection string to the new Vault (as a new secret) 
-### 3.	Register Application with Azure Active Directory. ( From here Client id and secrete id can be get.(setting ->key))
+### 3.	Register Application with Azure Active Directory. (using this steps - Client id and secrete id can get easily)
 ### 4.	Configure Application  code .Packages 
 ### -	Remove Redis cache connection string from configuration 
 ### -	Add support to load the connection string from Azure Key Vault 
