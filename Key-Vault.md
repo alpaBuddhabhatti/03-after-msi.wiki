@@ -1,4 +1,4 @@
-# Using Keyvalut storing secrete.
+# Using Key vault storing secret.
 
 ### 1 Create a new Vault in Azure Key Vault 
 ### 2.	Move the Redis cache connection string to the new Vault (as a new secret) 
