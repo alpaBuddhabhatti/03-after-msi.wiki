@@ -11,12 +11,12 @@
 
 ### 3 Update application/app service code
 
-      3.1 Remove user id and password from SqlDataConnection
+      3.1 Remove user id and password from SqlDataConnection (removing credential from webapp).
 
             <!– code Config change -->
-            <add name="SqlDataConnection" 
+            <add name="SqlDataConnectionMsi" 
               connectionString="data source=yourdatabase.database.windows.net;
-             initial catalog=MyAddressBookPlus;persist security
+             initial catalog=yourdatabaseName;persist security
             info=True;MultipleActiveResultSets=True;" />
 
 
@@ -24,11 +24,16 @@
          
       3.3 Update SqlConnection to use AAD access token for authentication 
           <!– code Repository -->
+           var connectionstringMsi = ConfigurationManager.ConnectionStrings["SqlDataConnectionMsi"].ConnectionString;
+
+            // configuring MSI
            var accesstoken = (new AzureServiceTokenProvider()).GetAccessTokenAsync("https://database.windows.net/").Result;
             db = new SqlConnection() {
                          AccessToken = accesstoken,
                          ConnectionString = connectionstring
                            };
 
+
+           
 
 
